@@ -16,7 +16,7 @@ def test_not_a_list():
         max_even_squared("apple")
         assert False, "expected and exception but none was raised"
     except TypeError as e:
-        assert "Non-list objects passed to function" in str(e)
+        assert "not a list" in str(e)
     ### YOUR CODE HERE ###
 
 def test_non_integer_in_list():
@@ -24,7 +24,7 @@ def test_non_integer_in_list():
         max_even_squared([1,2, 'apple'])
         assert False, "expected and exception but none was raised"
     except TypeError as e:
-        assert "non integer values in list passed to function" in str(e)
+        assert "only integers are allowed" in str(e)
 
     ### YOUR CODE HERE ###
 
@@ -33,7 +33,7 @@ def test_empty_list():
         max_even_squared([])
         assert False, "expected and exception but none was raised"
     except ValueError as e:
-        assert "Non-list objects passed to function" in str(e)
+        assert "no even numbers found" in str(e)
     ### YOUR CODE HERE ###
 
 
@@ -50,4 +50,4 @@ def test_empty_list():
 
 #max_even_squared([1, 2, "apple"])
 
-max_even_squared([])
+#max_even_squared([])
